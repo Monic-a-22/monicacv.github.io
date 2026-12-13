@@ -10,62 +10,68 @@ export default function Achievements() {
   const keyAchievements = [
     {
       icon: Sparkles,
-      title: "Built 4 QA Functions from Scratch",
-      description: "Established complete quality engineering functions at Seldon, Everstage, Simplilearn, and Pickyourtrail, from zero automation to comprehensive test suites.",
+      title: "Built 3 QA Functions from Scratch",
+      description: "Built quality engineering functions from zero at Seldon, Everstage and Pickyourtrail: strategy, automation frameworks, release gates and processes.",
       highlight: "Founding QA",
       color: "violet"
     },
     {
       icon: Code,
-      title: "~75% Automation Coverage",
-      description: "Achieved industry-leading automation coverage across multiple companies using Playwright, Cypress, and Pytest frameworks.",
+      title: "75% UI Automation Coverage",
+      description: "Reached 75% UI automation coverage on a multi-component ML platform at Seldon, and 0% to 70% at Everstage, with Playwright, Cypress and Pytest.",
       highlight: "Technical Excellence",
       color: "emerald"
     },
     {
       icon: TrendingUp,
-      title: "~55–60% Defect Reduction",
-      description: "Consistently reduced production issues through systematic test strategy, automation, and quality gates implementation.",
+      title: "Up to 55% Fewer Production Incidents",
+      description: "Cut production incidents by 55% at Simplilearn and production issues by 45% at Everstage through test strategy, automation and quality gates.",
       highlight: "Business Impact",
       color: "amber"
     },
     {
       icon: Users,
-      title: "15+ Engineers Mentored",
-      description: "Developed junior QA engineers into skilled automation engineers through hands-on mentoring and structured learning programs.",
+      title: "14 Engineers Mentored",
+      description: "Mentored 14 QA and SDET engineers (5 at Everstage, 9 at Simplilearn) and interviewed 30+ QA and SDET candidates.",
       highlight: "Leadership",
       color: "blue"
     },
     {
       icon: Zap,
-      title: "60% Execution Time Reduction",
-      description: "Optimized test suites for parallel execution and smart test selection, dramatically reducing regression cycle times.",
+      title: "50% Faster Regression Runs",
+      description: "Cut regression run time by 50% at Simplilearn and 45% at Pickyourtrail.",
       highlight: "Efficiency",
       color: "rose"
     },
     {
       icon: Shield,
-      title: "Enterprise-Scale Quality",
-      description: "Led quality for platforms serving enterprise clients, including ML deployment infrastructure and EdTech platforms with millions of users.",
-      highlight: "Scale",
+      title: "AI and LLM Platform Quality",
+      description: "Testing an enterprise AI platform at TrueFoundry: AI gateway routing and guardrails, LLM and agent evaluation, MCP tool integrations and GPU model deployments.",
+      highlight: "AI Quality",
       color: "cyan"
     }
   ];
 
   const metrics = [
-    { value: "7+", label: "Years Experience", description: "In Quality Engineering" },
-    { value: "5", label: "Companies", description: "Across SaaS & Enterprise" },
-    { value: "~75%", label: "Peak Coverage", description: "Automation Coverage" },
-    { value: "15+", label: "Engineers", description: "Mentored & Grown" },
-    { value: "500+", label: "Test Cases/Sprint", description: "At Amazon Scale" },
-    { value: "15+", label: "Device Types", description: "Tested at Amazon" }
+    { value: "8", label: "Years Experience", description: "QA Automation & SDET" },
+    { value: "7", label: "Companies", description: "Amazon to AI platforms" },
+    { value: "75%", label: "Peak Coverage", description: "UI Automation" },
+    { value: "14", label: "Engineers", description: "Mentored" },
+    { value: "30+", label: "Candidates", description: "Interviewed" },
+    { value: "3", label: "QA Functions", description: "Built from Scratch" }
   ];
 
   const certifications = [
     {
       title: "ISTQB Certified Tester",
-      subtitle: "Foundation Level",
+      subtitle: "Foundation Level (CTFL)",
       issuer: "International Software Testing Qualifications Board",
+      icon: Award
+    },
+    {
+      title: "ISTQB Certified Tester",
+      subtitle: "Testing with Generative AI (CT-GenAI), 2026",
+      issuer: "ISTQB, issued through GASQ",
       icon: Award
     }
   ];
@@ -108,7 +114,7 @@ export default function Achievements() {
               Achievements & <span className="text-violet-400">Recognition</span>
             </h1>
             <p className="text-lg text-slate-400 max-w-2xl mx-auto">
-              Measurable impact and milestones from 7+ years of building quality systems.
+              Measurable impact and milestones from 8 years of building quality systems.
             </p>
           </motion.div>
         </div>
@@ -263,9 +269,9 @@ export default function Achievements() {
             
             <div className="grid md:grid-cols-3 gap-8">
               {[
-                { value: "~55–60%", label: "Average Defect Reduction", sublabel: "across companies" },
-                { value: "60%", label: "Faster Regression Cycles", sublabel: "through optimization" },
-                { value: "0 → 70%+", label: "Automation Journey", sublabel: "repeatedly achieved" }
+                { value: "55%", label: "Fewer Production Incidents", sublabel: "at Simplilearn" },
+                { value: "50%", label: "Faster Regression Runs", sublabel: "at Simplilearn" },
+                { value: "0 → 70%", label: "Automation Coverage", sublabel: "at Everstage" }
               ].map((stat, idx) => (
                 <motion.div
                   key={idx}

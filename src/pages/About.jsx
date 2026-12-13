@@ -26,9 +26,10 @@ export default function About() {
 
   const journey = [
     { year: "2018", title: "Started as QA at Amazon", desc: "Worked on Alexa & Devices at enterprise scale" },
-    { year: "2021", title: "QA Automation at Pickyourtrail", desc: "Owned quality for the first mobile app launch" },
+    { year: "2021", title: "QA Engineer at Pickyourtrail", desc: "Built QA from scratch and led the first iOS and Android app launch" },
     { year: "2022", title: "SDET 3 at Simplilearn", desc: "Scaled automation for a high-traffic EdTech platform" },
-    { year: "2024", title: "Founding Lead QA at Seldon", desc: "Building QA for a cloud-native ML platform" }
+    { year: "2024", title: "Founding Lead QA at Seldon", desc: "Built QA from scratch for a cloud-native ML platform" },
+    { year: "2026", title: "Senior SDET at TrueFoundry", desc: "Testing AI agents, LLMs and ML platforms in production" }
   ];
 
   return (
@@ -52,7 +53,7 @@ export default function About() {
             >
               <div className="inline-flex items-center gap-2 text-violet-400 mb-6">
                 <MapPin className="w-4 h-4" />
-                <span className="text-sm">London, United Kingdom</span>
+                <span className="text-sm">Chennai, India · Open to relocate: UK & Europe</span>
               </div>
 
               <h1 className="text-4xl lg:text-5xl font-bold text-white mb-6">
@@ -61,8 +62,8 @@ export default function About() {
               </h1>
 
               <p className="text-lg text-slate-400 leading-relaxed">
-                I'm Monica Rao, a Quality Engineering leader who has spent the last
-                7+ years helping product startups build reliable, scalable software.
+                I'm Monica Rao, a Senior SDET and QA Automation Engineer who has spent the last
+                8 years helping product companies build reliable, scalable software.
               </p>
             </motion.div>
 
@@ -76,7 +77,7 @@ export default function About() {
                 <div className="w-full h-full rounded-3xl bg-slate-900 flex items-center justify-center">
                   <div className="text-center">
                     <div className="text-8xl font-bold text-violet-500/20">MR</div>
-                    <div className="text-slate-500 mt-4">Quality Engineering Leader</div>
+                    <div className="text-slate-500 mt-4">Senior SDET · QA Automation</div>
                   </div>
                 </div>
               </div>
@@ -86,7 +87,7 @@ export default function About() {
                   <Award className="w-8 h-8 text-amber-500" />
                   <div>
                     <div className="text-white font-semibold">ISTQB Certified</div>
-                    <div className="text-slate-500 text-sm">Foundation Level</div>
+                    <div className="text-slate-500 text-sm">Foundation Level (CTFL) · Testing with Generative AI (CT-GenAI)</div>
                   </div>
                 </div>
               </div>
@@ -123,12 +124,14 @@ export default function About() {
                 I've joined startups at their earliest stages, often as the first or founding QA
                 engineer. At <span className="text-violet-400">Everstage</span>, I built automation from zero to 70%
                 coverage. At <span className="text-violet-400">Pickyourtrail</span>, I owned quality for their first
-                mobile app launch. At <span className="text-violet-400">Seldon</span>, I'm building the QA function
-                for a cloud-native ML platform running on Kubernetes.
+                mobile app launch. At <span className="text-violet-400">Seldon</span>, I built the QA function
+                for a cloud-native ML platform running on Kubernetes. Seldon was acquired by
+                <span className="text-violet-400"> TrueFoundry</span>, where I now test AI agents, LLMs and
+                the AI gateway that enterprises use in production.
               </p>
 
               <p>
-                <span className="text-white font-semibold">What drives me isn't just finding bugs</span> is
+                <span className="text-white font-semibold">What drives me isn't just finding bugs.</span> It's
                 architecting quality into the DNA of a product. I believe QA should be a strategic
                 partner, not a gatekeeper. My approach blends technical depth (Playwright,
                 Cypress, Pytest, CI/CD) with quality leadership (strategy, process design,

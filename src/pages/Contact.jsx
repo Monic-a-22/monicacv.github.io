@@ -85,11 +85,12 @@ export default function Contact() {
 
   const topics = [
     "Building QA functions from scratch (Founding QA)",
+    "Testing AI agents, LLMs and AI gateways",
     "Test strategy & quality systems design",
     "Automation architecture (Playwright, Cypress, Pytest)",
     "Release quality ownership & quality gates",
     "Scaling QA teams & mentoring engineers",
-    "Senior / Lead QA roles in product startups"
+    "Senior SDET and QA Automation roles at product companies"
   ];
 
   return (
@@ -168,8 +169,8 @@ export default function Contact() {
                   <span className="text-white font-medium">Location</span>
                 </div>
                 <p className="text-slate-300">
-                  Based in India, currently working with a London-based startup (Seldon) in a remote setup. 
-                  Primarily targeting UK relocation opportunities; also open to remote roles.
+                  Based in Chennai, India. Open to relocate to the UK, Ireland, the Netherlands,
+                  Germany or Finland (I need visa sponsorship). Also open to remote roles.
                 </p>
               </div>
 
@@ -324,7 +325,7 @@ export default function Contact() {
               Currently Open to New Opportunities
             </h2>
             <p className="text-lg text-slate-400 max-w-2xl mx-auto">
-              I’m actively exploring Founding QA, QA Lead, and Senior Quality Engineer roles at product startups in the UK and EU. 
+              I’m actively exploring Senior SDET, QA Automation and Founding QA roles at product companies in the UK and Europe. 
               Open to both relocation opportunities and remote teams.
             </p>
           </motion.div>

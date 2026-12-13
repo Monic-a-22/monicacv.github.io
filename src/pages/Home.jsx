@@ -9,6 +9,7 @@ export default function Home() {
   const [currentTagline, setCurrentTagline] = useState(0);
   
   const taglines = [
+    "Testing AI Agents, LLMs and ML Platforms",
     "Building Quality Systems, Not Just Running Tests",
     "From Zero to Release Confidence",
     "Founding QA Leadership for Product Teams",
@@ -24,10 +25,10 @@ export default function Home() {
   }, []);
 
   const highlights = [
-    { icon: Shield, label: "7+ Years", desc: "Quality Engineering" },
-    { icon: Rocket, label: "5 Companies", desc: "Across SaaS & Enterprise" },
-    { icon: Code2, label: "~75%", desc: "Automation Coverage" },
-    { icon: Sparkles, label: "~55–60%", desc: "Defect Reduction" }
+    { icon: Shield, label: "8 Years", desc: "QA Automation & SDET" },
+    { icon: Rocket, label: "3 QA Functions", desc: "Built from Scratch" },
+    { icon: Code2, label: "75%", desc: "UI Automation Coverage" },
+    { icon: Sparkles, label: "55%", desc: "Fewer Production Incidents" }
   ];
 
   return (
@@ -67,7 +68,7 @@ export default function Home() {
               </h1>
 
               <h2 className="font-display text-2xl lg:text-3xl font-semibold tracking-tight text-slate-300 mb-4">
-                Founding Lead QA & Quality Engineer
+                Senior SDET & QA Automation Engineer
               </h2>
 
               <motion.p
@@ -81,10 +82,12 @@ export default function Home() {
               </motion.p>
 
               <p className="text-lg text-slate-400 mb-12 leading-[1.8] max-w-xl">
-                I design, build, and run quality systems for product companies. 
-                With 7+ years specializing in SaaS startups, I've established QA functions 
-                from scratch, achieving up to 75% automation coverage and reducing
-                production issues by ~55–60%.
+                I design, build, and run quality systems for product companies.
+                With 8 years across Amazon, SaaS startups and AI/ML platforms, I've built
+                QA functions from scratch three times, reached 75% UI automation coverage
+                and cut production incidents by up to 55%. Today I test AI agents, LLMs
+                and ML platforms. Based in Chennai, India, and open to relocate to the
+                UK and Europe.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -140,7 +143,7 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* Current Role - Seldon */}
+      {/* Current Role - TrueFoundry */}
       <section className="relative py-32 border-b border-slate-800/50 bg-slate-900/30 overflow-hidden">
         {/* Subtle background accent */}
         <div className="absolute top-0 right-1/4 w-96 h-96 bg-violet-600/5 rounded-full blur-3xl" />
@@ -159,17 +162,18 @@ export default function Home() {
 
             {/* Title */}
             <h2 className="font-display text-3xl lg:text-4xl font-bold tracking-tight text-white mb-6">
-              Founding Lead QA at <span className="text-violet-400">Seldon</span>
-              <span className="text-slate-500 text-2xl ml-2">(UK)</span>
+              Senior SDET at <span className="text-violet-400">TrueFoundry</span>
             </h2>
 
             {/* Description */}
             <p className="text-xl text-slate-300 leading-[1.8] mb-12 max-w-3xl">
-              Leading quality for a cloud-native ML inference and deployment platform. 
-              Built the QA function from scratch, designed Playwright and Pytest automation 
-              frameworks achieving <span className="text-violet-400 font-semibold">~75% UI automation coverage</span>, 
-              integrated CI/CD pipelines using GitHub Actions, and improved API reliability 
-              with schema validation and observability on a Kubernetes-based distributed system.
+              Owning quality for an AI platform that enterprises use to run LLMs, AI agents and
+              ML models in production on Kubernetes. I test the AI gateway (model routing, fallbacks,
+              rate limits and guardrails across OpenAI, Anthropic, Bedrock and self-hosted models),
+              build <span className="text-violet-400 font-semibold">evaluation checks for LLM and agent outputs</span>,
+              validate agent workflows with MCP servers, and own release sign-off. Before this I was
+              founding QA at Seldon, which TrueFoundry acquired, where I reached
+              <span className="text-violet-400 font-semibold"> 75% UI automation coverage</span>.
             </p>
 
             {/* Tech Tags */}
@@ -180,14 +184,15 @@ export default function Home() {
               <div className="flex flex-wrap gap-3">
                 {[
                   'Playwright',
-                  'Pytest', 
-                  'Kafka',
-                  'Grafana',
+                  'Pytest',
+                  'Python',
+                  'TypeScript',
+                  'LLM Evaluation',
+                  'AI Gateway Testing',
+                  'MCP',
                   'Kubernetes',
-                  'GitHub Actions',
-                  'Python SDK',
-                  'ML Platform',
-                  'Event-Driven Architecture'
+                  'Grafana',
+                  'CI/CD'
                 ].map((tech, idx) => (
                   <motion.span
                     key={tech}
@@ -291,6 +296,7 @@ export default function Home() {
           
           <div className="flex flex-wrap justify-center items-center gap-10 lg:gap-16">
             {[
+              { name: 'TrueFoundry', hasCase: false },
               { name: 'Seldon', hasCase: true },
               { name: 'Kula', hasCase: false },
               { name: 'Everstage', hasCase: true },

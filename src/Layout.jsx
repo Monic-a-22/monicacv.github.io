@@ -38,7 +38,6 @@ export default function Layout({ children, currentPageName }) {
     { name: 'Experience', page: 'Experience', icon: Briefcase },
     { name: 'Case Studies', page: 'CaseStudies', icon: FileText },
     { name: 'Achievements', page: 'Achievements', icon: Award },
-    { name: 'Testimonials', page: 'Testimonials', icon: MessageSquare },
     { name: 'Contact', page: 'Contact', icon: Mail }
   ];
 
@@ -144,12 +143,12 @@ export default function Layout({ children, currentPageName }) {
                 <span className="text-white font-semibold text-lg">Monica Rao</span>
               </Link>
               <p className="text-slate-400 mb-6 max-w-md">
-                Founding Lead QA and Quality Engineering Leader helping product startups 
-                build reliable software through strategic quality systems.
+                Senior SDET and QA Automation Engineer. Founding QA at product startups,
+                now testing AI agents, LLMs and ML platforms. Open to relocate: UK & Europe.
               </p>
               <div className="flex gap-3">
                 <a 
-                  href="https://linkedin.com/in/monicarao" 
+                  href="https://www.linkedin.com/in/monica-cv" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-700 transition-all"
@@ -157,7 +156,7 @@ export default function Layout({ children, currentPageName }) {
                   <Linkedin className="w-5 h-5" />
                 </a>
                 <a 
-                  href="https://github.com/monicarao" 
+                  href="https://github.com/monic-a-22" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-700 transition-all"
@@ -165,7 +164,7 @@ export default function Layout({ children, currentPageName }) {
                   <Github className="w-5 h-5" />
                 </a>
                 <a 
-                  href="mailto:monica.rao@example.com"
+                  href="mailto:cvmonica97@gmail.com"
                   className="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-700 transition-all"
                 >
                   <Mail className="w-5 h-5" />

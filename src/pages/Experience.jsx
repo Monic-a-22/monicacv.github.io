@@ -8,49 +8,72 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
 export default function Experience() {
-  const [expandedId, setExpandedId] = useState('seldon');
+  const [expandedId, setExpandedId] = useState('truefoundry');
 
   const experiences = [
     {
-      id: 'seldon',
-      company: 'Seldon',
-      role: 'Founding Lead QA',
-      type: 'Full-time',
-      period: 'July 2024 – Present',
-      location: 'London, UK',
-      logo: 'S',
-      color: 'violet',
+      id: 'truefoundry',
+      company: 'TrueFoundry',
+      role: 'Senior Software Development Engineer in Test (SDET)',
+      type: 'Full-time · Founding QA team',
+      period: 'April 2026 – Present',
+      location: 'Bengaluru, India (remote)',
+      logo: 'TF',
+      color: 'cyan',
       current: true,
       highlights: [
-        'Established the QA function from scratch with test strategy, quality gates, and release processes',
-        'Owned end-to-end quality across UI, API, SDK, and complex workflow testing',
-        'Built Playwright + Pytest automation frameworks achieving ~75% UI coverage for a Kafka-based platform',
-        'Built API test suites with schema validation and CI quality gates in GitHub Actions',
-        'Used Grafana signals to monitor test health and improve system stability'
+        'Own quality for an AI platform that enterprises use to run LLMs, AI agents and ML models in production on Kubernetes',
+        'AI gateway: test model routing, fallbacks, rate limiting, budgets and guardrails across OpenAI, Anthropic, Bedrock and self-hosted models, plus load and performance tests for latency and throughput',
+        'Build evaluation checks for LLM and agent outputs, covering response quality, tool calls and regressions between model versions',
+        'Validate end-to-end agent workflows, including MCP server and tool integrations',
+        'Test model deployments, autoscaling and GPU workloads across AWS, GCP and Azure clusters',
+        'Built UI and API automation in Playwright and Pytest, wired into CI/CD as release quality gates; own release sign-off'
       ],
-      tech: ['Playwright', 'Pytest', 'Python', 'Kafka', 'Grafana', 'GitHub Actions', 'Kubernetes', 'Docker'],
+      tech: ['Playwright', 'Pytest', 'Python', 'TypeScript', 'Kubernetes', 'Docker', 'REST APIs', 'Grafana', 'CI/CD'],
       metrics: [
-        { label: 'UI Coverage', value: '~75%' },
-        { label: 'QA Function', value: '0 → Full' },
-        { label: 'Release Confidence', value: 'Predictable' }
+        { label: 'Focus', value: 'AI / LLM Quality' },
+        { label: 'Release', value: 'Sign-off Owner' }
+      ]
+    },
+    {
+      id: 'seldon',
+      company: 'Seldon',
+      role: 'Senior QA Automation Engineer / Founding Lead QA',
+      type: 'Full-time · Founding QA',
+      period: 'July 2024 – March 2026',
+      location: 'Remote (UK company)',
+      logo: 'S',
+      color: 'violet',
+      highlights: [
+        'Joined as the sole QA engineer and built the QA function from scratch: QA vision, test strategy, processes and release quality gates',
+        'Single owner of product quality across Kubernetes-based ML platforms, core services, SDKs, Kafka workflows and deployment pipelines',
+        'Designed Playwright and Pytest automation frameworks, reaching 75% UI automation coverage across a multi-component ML platform',
+        'Implemented API mocking and test isolation, improving test reliability and CI stability; integrated automation into Jenkins and GitHub Actions',
+        'Introduced Xray for test management with dashboards and quality reporting; acted as Scrum Master',
+        'Seldon was acquired by TrueFoundry, and I moved across with the platform'
+      ],
+      tech: ['Playwright', 'Pytest', 'Cypress', 'Kubernetes', 'Kafka', 'GitHub Actions', 'Jenkins', 'Xray', 'Grafana'],
+      metrics: [
+        { label: 'UI Coverage', value: '75%' },
+        { label: 'QA Function', value: '0 → Full' }
       ]
     },
     {
       id: 'kula',
       company: 'Kula',
       role: 'Senior QA Engineer',
-      type: 'Full-time',
+      type: 'Full-time · Founding QA team',
       period: 'January 2024 – April 2024',
       location: 'Chennai, India',
       logo: 'K',
       color: 'emerald',
       highlights: [
-        'Improved release cycle time by ~30% through optimized testing processes',
-        'Increased automation coverage from ~40% to ~65% using Cypress',
-        'Implemented shift-left testing practices across engineering teams',
-        'Collaborated with product and engineering on quality strategy'
+        'Second founding QA engineer at a SaaS recruitment startup',
+        'Owned release sign-off for weekly deployments, with authority to block production releases',
+        'Built and expanded Cypress and JavaScript automation for critical user journeys, plus a sanity suite to stabilise frequent releases',
+        'Reduced release time by 30% and improved test coverage from 40% to 65%'
       ],
-      tech: ['Cypress', 'JavaScript', 'TypeScript', 'CI/CD'],
+      tech: ['Cypress', 'JavaScript', 'API Testing', 'UI Testing', 'CI/CD'],
       metrics: [
         { label: 'Release Time', value: '-30%' },
         { label: 'Coverage', value: '40% → 65%' }
@@ -66,17 +89,15 @@ export default function Experience() {
       logo: 'E',
       color: 'amber',
       highlights: [
-        'Founding QA team member, built automation from zero to ~70% coverage',
-        'Reduced production defects by ~55–60% through comprehensive testing strategy',
-        'Mentored 5 junior QA engineers on automation and best practices',
-        'Owned end-to-end quality for multiple product areas',
-        'Designed and implemented test strategy and quality gates'
+        'Part of a 3-member founding QA team that built automation frameworks from zero for two products',
+        'Grew automation coverage from 0% to 70% across two stacks: Cypress with JavaScript, and Playwright with Python',
+        'Reduced production issues by 45%',
+        'Mentored 5 junior QA engineers and reviewed their test cases, automation code and bug reports'
       ],
-      tech: ['Playwright', 'Cypress', 'Python', 'Pytest', 'Selenium', 'Jira', 'Xray'],
+      tech: ['Playwright', 'Python', 'Cypress', 'JavaScript', 'API Testing', 'CI/CD'],
       metrics: [
-        { label: 'Coverage', value: '0 → ~70%' },
-        { label: 'Defects', value: '~55–60%' },
-        { label: 'Regression Cycles', value: '~60% Faster' }
+        { label: 'Coverage', value: '0 → 70%' },
+        { label: 'Production Issues', value: '-45%' }
       ]
     },
     {
@@ -89,65 +110,63 @@ export default function Experience() {
       logo: 'SL',
       color: 'blue',
       highlights: [
-        'Increased regression coverage by ~65% through framework improvements',
-        'Reduced regression execution time by ~60% via parallel execution',
-        'Decreased production incidents by ~55–60% with enhanced test coverage',
-        'Mentored 9 QA/SDET engineers on automation and testing practices',
-        'Led automation strategy for web and mobile platforms'
+        'Owned end-to-end quality for a core product module, including UI, backend workflows and cart and checkout flows',
+        'Led automation in Cypress and JavaScript, scaling the existing framework; owned release testing and sign-off',
+        'Reduced production incidents by 55%, expanded regression coverage by 65% and cut regression run time by 50%',
+        'Mentored and guided 9 QA and SDET engineers'
       ],
-      tech: ['Selenium', 'TestNG', 'Java', 'Jenkins', 'Appium'],
+      tech: ['Cypress', 'JavaScript', 'Docker', 'API Testing', 'CI/CD'],
       metrics: [
-        { label: 'Regression Coverage', value: '+65%' },
-        { label: 'Execution Time', value: '~60% Faster' },
-        { label: 'Production Issues', value: '~55–60%' }
+        { label: 'Production Incidents', value: '-55%' },
+        { label: 'Regression Time', value: '-50%' }
       ]
     },
     {
       id: 'pickyourtrail',
       company: 'Pickyourtrail',
-      role: 'QA Automation Engineer',
-      type: 'Full-time',
+      role: 'Quality Assurance Engineer',
+      type: 'Full-time · Built QA from scratch',
       period: 'March 2021 – March 2022',
       location: 'Chennai, India',
       logo: 'P',
       color: 'rose',
       highlights: [
-        'Built automation framework from scratch using Playwright + Python',
-        'Achieved ~60% regression coverage within 8 months',
-        'Owned QA for the company\'s first mobile app launch',
-        'Reduced regression execution time by ~45%',
-        'Mentored 3 QA engineers during automation and mobile testing transition'
+        'Built the QA function from scratch at a travel-tech startup, in a 3-member QA team supporting 25 to 30 developers',
+        'Core QA owner for the company\'s first iOS and Android app launch, from design testing to release sign-off',
+        'Built and scaled web automation in Playwright and Python, with sanity, regression and E2E suites',
+        'Reached 60% regression coverage and reduced regression run time by 45%'
       ],
-      tech: ['Playwright', 'Python', 'Selenium', 'Appium'],
+      tech: ['Playwright', 'Python', 'Mobile Testing', 'E2E Testing', 'CI/CD'],
       metrics: [
-        { label: 'Coverage', value: '0 → ~60%' },
-        { label: 'Regression Time', value: '~45% Faster' }
+        { label: 'Regression Coverage', value: '60%' },
+        { label: 'Regression Time', value: '-45%' }
       ]
     },
     {
       id: 'amazon',
       company: 'Amazon',
-      role: 'Quality Associate (Alexa & Devices)',
+      role: 'QA Engineer (Alexa & Devices)',
       type: 'Full-time',
       period: 'October 2018 – March 2021',
       location: 'Chennai, India',
       logo: 'A',
       color: 'orange',
       highlights: [
-        'Worked on Alexa and device ecosystem across 15+ device types',
-        'Executed 500+ test cases per sprint with high precision',
-        'Contributed to Selenium/TestNG automation framework',
-        'Gained foundational understanding of enterprise-scale QA'
+        'Manual and automated testing on Alexa features across audio, video, localisation and mobile platforms',
+        'Contributed to automation with Selenium and TestNG; built 30+ automated test scripts',
+        'Executed 200+ test cases per sprint and improved testing efficiency by 30%',
+        'Worked with 50+ developers across 3 locations'
       ],
       tech: ['Selenium', 'TestNG', 'Java', 'Manual Testing'],
       metrics: [
-        { label: 'Devices Tested', value: '15+ Types' },
-        { label: 'Test Cases/Sprint', value: '500+' }
+        { label: 'Test Cases/Sprint', value: '200+' },
+        { label: 'Efficiency', value: '+30%' }
       ]
     }
   ];
 
   const colorClasses = {
+    cyan: { bg: 'bg-cyan-500', light: 'bg-cyan-500/10', text: 'text-cyan-400', border: 'border-cyan-500/30' },
     violet: { bg: 'bg-violet-500', light: 'bg-violet-500/10', text: 'text-violet-400', border: 'border-violet-500/30' },
     emerald: { bg: 'bg-emerald-500', light: 'bg-emerald-500/10', text: 'text-emerald-400', border: 'border-emerald-500/30' },
     amber: { bg: 'bg-amber-500', light: 'bg-amber-500/10', text: 'text-amber-400', border: 'border-amber-500/30' },
@@ -178,17 +197,17 @@ export default function Experience() {
               Professional <span className="text-violet-400">Journey</span>
             </h1>
             <p className="text-lg text-slate-400 max-w-2xl mx-auto">
-              7+ years of building quality systems across startups and enterprises,
-              from Alexa at Amazon to cloud-native ML platforms at Seldon.
+              8 years of building quality systems across startups and enterprises,
+              from Alexa at Amazon to AI and ML platforms at Seldon and TrueFoundry.
             </p>
 
             {/* Quick stats */}
             <div className="flex flex-wrap justify-center gap-8 mt-12">
               {[
-                { label: 'Years Experience', value: '7+' },
-                { label: 'Companies', value: '5' },
-                { label: 'QA Functions Built', value: '4' },
-                { label: 'Engineers Mentored', value: '15+' }
+                { label: 'Years Experience', value: '8' },
+                { label: 'Companies', value: '7' },
+                { label: 'QA Functions Built', value: '3' },
+                { label: 'Engineers Mentored', value: '14' }
               ].map((stat, idx) => (
                 <motion.div
                   key={idx}
@@ -365,7 +384,7 @@ export default function Experience() {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-white">Bachelor of Engineering</h3>
-                <p className="text-slate-300">Electronics and Communication Engineering (ECE)</p>
+                <p className="text-slate-300">Electrical, Electronics and Communications Engineering · 2014 – 2018</p>
                 <p className="text-slate-500 mt-1">Agni College of Technology</p>
               </div>
             </div>

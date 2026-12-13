@@ -15,25 +15,25 @@ export default function CaseStudies() {
       id: 'seldon',
       company: 'Seldon',
       title: 'Building QA from Zero for a Cloud-Native ML Platform',
-      subtitle: 'Founding Lead QA · Current Role',
+      subtitle: 'Founding Lead QA · Jul 2024 – Mar 2026',
       color: 'violet',
       icon: Sparkles,
-      context: 'Seldon is a leading ML deployment platform enabling organizations to deploy, scale, and monitor machine learning models on Kubernetes. The platform serves enterprise clients requiring enterprise-grade reliability.',
+      context: 'Seldon is an ML deployment platform for deploying, scaling and monitoring machine learning models on Kubernetes, used by enterprise clients. Seldon was later acquired by TrueFoundry.',
       problem: 'As the company scaled, there was no dedicated QA function. Quality was ad-hoc, release confidence was low, and there was no systematic approach to testing the complex cloud-native, microservices architecture.',
-      role: 'Brought in as the Founding Lead QA to establish the entire quality engineering function from scratch.',
+      role: 'Joined as the sole QA engineer and Founding Lead QA to build the quality engineering function from scratch.',
       whatIDid: [
-        'Designed and implemented comprehensive test strategy covering UI, API, and integration layers',
-        'Built Playwright + Pytest automation frameworks from ground up for a Kafka-based platform',
-        'Created API test suites with schema validation and isolation strategies for microservices on Kubernetes',
-        'Integrated GitHub Actions CI pipelines for automated quality gates and regression',
-        'Defined quality metrics and leveraged Grafana for release visibility',
-        'Became the single point of accountability for product quality'
+        'Defined the QA vision, test strategy, processes and release quality gates',
+        'Built Playwright and Pytest automation frameworks for a Kafka-based, multi-component platform',
+        'Implemented API mocking and test isolation, improving test reliability and CI stability',
+        'Integrated automation into CI/CD pipelines in Jenkins and GitHub Actions',
+        'Introduced Xray for test management, with dashboards and quality reporting',
+        'Used Grafana dashboards to catch issues in production and test environments after release',
+        'Single owner of product quality; also acted as Scrum Master'
       ],
-      tools: ['Playwright', 'Pytest', 'Python', 'Kafka', 'Grafana', 'GitHub Actions', 'Kubernetes', 'Docker', 'PostgreSQL'],
+      tools: ['Playwright', 'Pytest', 'Python', 'Kafka', 'Grafana', 'GitHub Actions', 'Jenkins', 'Kubernetes', 'Xray'],
       results: [
-        { metric: '~75%', label: 'UI automation coverage achieved' },
+        { metric: '75%', label: 'UI automation coverage across the ML platform' },
         { metric: '0 → Full', label: 'QA function built with ownership, processes, and quality gates' },
-        { metric: 'High', label: 'Predictable release confidence for a complex ML platform' }
       ],
       impact: 'Transformed quality from an afterthought into a core engineering capability, enabling faster, safer, and more scalable releases for enterprise ML deployments running in production.'
     },
@@ -48,20 +48,17 @@ export default function CaseStudies() {
       problem: 'When I joined as part of the founding QA team, there was zero automation. Testing was entirely manual, which slowed down releases and allowed regressions to escape into production. The team needed a scalable quality system, not just more manual testing.',
       role: 'Founding QA team member responsible for establishing automation and quality processes.',
       whatIDid: [
-        'Built automation framework from scratch using Playwright and Python',
-        'Designed test strategy balancing coverage, speed, and maintainability',
-        'Implemented E2E, integration, and API test suites',
-        'Mentored 5 junior QA engineers on automation best practices and framework usage',
-        'Introduced quality gates integrated with CI/CD pipelines',
-        'Owned end-to-end quality for multiple product areas'
+        'Part of a 3-member founding QA team that built automation frameworks from zero for two products',
+        'Worked across two stacks: Cypress with JavaScript, and Playwright with Python',
+        'Designed and built sanity and regression automation suites from scratch',
+        'Owned end-to-end quality for assigned product areas: test design, manual testing and automation',
+        'Mentored 5 junior QA engineers and reviewed their test cases, automation code and bug reports'
       ],
-      tools: ['Playwright', 'Python', 'Pytest', 'Selenium', 'Jira', 'Xray', 'Jenkins'],
+      tools: ['Playwright', 'Python', 'Cypress', 'JavaScript', 'API Testing', 'CI/CD'],
       results: [
-        { metric: '0 → ~70%', label: 'Automation coverage achieved' },
-        { metric: '~55–60%', label: 'Reduction in production defects' },
-        { metric: '~60%', label: 'Faster regression cycles' },
-        { metric: '5', label: 'Engineers mentored into automation contributors' },
-        { metric: 'Clear', label: 'Ownership and predictable release quality' }
+        { metric: '0 → 70%', label: 'Automation coverage across two stacks' },
+        { metric: '45%', label: 'Fewer production issues' },
+        { metric: '5', label: 'Junior QA engineers mentored' }
       ],
       impact: 'Transformed quality from a release bottleneck into a scalable engineering capability, enabling the company to move faster while significantly improving product stability and customer trust.'
     },
@@ -74,21 +71,19 @@ export default function CaseStudies() {
       icon: TrendingUp,
       context: 'Simplilearn is a leading online learning platform serving millions of users worldwide across web, mobile, and API surfaces. The platform operates at high scale, making stability, performance, and release reliability business-critical.',
       problem: 'Regression testing was becoming a major bottleneck. Test execution was slow, coverage was inconsistent across critical flows, and production incidents were directly impacting learner experience and business metrics.',
-      role: 'Senior SDET responsible for scaling automation coverage and execution efficiency across teams.',
+      role: 'Senior SDET owning automation, quality and release readiness for a major product module.',
       whatIDid: [
-        'Re-architected the regression suite to support parallel execution',
-        'Expanded test coverage across critical user journeys on web and mobile',
-        'Implemented performance testing for high-traffic API endpoints',
-        'Mentored 9 QA/SDET engineers on advanced automation design and execution',
-        'Introduced shift-left testing practices across the development lifecycle',
-        'Led automation strategy for both web and mobile platforms'
+        'Owned end-to-end quality for a core module, including UI, backend workflows and cart and checkout flows',
+        'Tested payment flows: checkout, payment gateway and refunds',
+        'Led automation in Cypress and JavaScript, scaling the existing framework',
+        'Owned release testing and sign-off for the module and took part in cross-team release approvals',
+        'Mentored and guided 9 QA and SDET engineers'
       ],
-      tools: ['Selenium', 'TestNG', 'Java', 'Jenkins', 'Appium', 'JMeter'],
+      tools: ['Cypress', 'JavaScript', 'Docker', 'API Testing', 'CI/CD'],
       results: [
         { metric: '+65%', label: 'Increase in regression coverage' },
-        { metric: '~60%', label: 'Faster regression execution time' },
-        { metric: '~55–60%', label: 'Reduction in production issues' },
-        { metric: 'Improved', label: 'Predictable releases and earlier defect detection' }
+        { metric: '50%', label: 'Faster regression execution time' },
+        { metric: '55%', label: 'Fewer production incidents' }
       ],
       impact: 'Transformed QA from a release bottleneck into a scalable quality engine, enabling faster feature delivery while significantly improving platform stability and user trust.'
     },
@@ -96,26 +91,23 @@ export default function CaseStudies() {
       id: 'pickyourtrail',
       company: 'Pickyourtrail',
       title: 'Owning QA for the First Mobile App Launch',
-      subtitle: 'QA Automation Engineer',
+      subtitle: 'Quality Assurance Engineer · Built QA from scratch',
       color: 'rose',
       icon: Shield,
       context: 'Pickyourtrail is a travel-tech company preparing to launch its first mobile application to complement an existing web platform. This was a critical product milestone with direct impact on customer experience and business growth.',
       problem: 'The company had no existing mobile testing infrastructure, and web automation coverage was also limited. Launching a brand-new mobile app without a strong quality foundation posed high risk to brand trust and user retention.',
-      role: 'QA Automation Engineer owning quality for both the web platform and the new mobile app launch.',
+      role: 'Built the QA function from scratch in a 3-member QA team supporting 25 to 30 developers, and was core QA owner for the first mobile app launch.',
       whatIDid: [
-        'Built the web automation framework from scratch using Playwright and Python',
-        'Designed and executed the mobile testing strategy for the first app release',
-        'Created comprehensive regression suites covering critical user journeys',
-        'Implemented API testing for backend services to reduce end-to-end risk',
-        'Worked closely with developers to define and enforce quality standards',
-        'Mentored 3 QA engineers during the transition to automation and mobile testing'
+        'Built and scaled web automation in Playwright and Python',
+        'Owned quality for the first iOS and Android app launch, from design testing to release sign-off',
+        'Built and maintained sanity, regression and E2E suites for critical user journeys',
+        'Tested payment flows for travel bookings: checkout, payment gateway and refunds'
       ],
-      tools: ['Playwright', 'Python', 'Selenium', 'Appium', 'Postman'],
+      tools: ['Playwright', 'Python', 'Mobile Testing', 'E2E Testing', 'CI/CD'],
       results: [
-        { metric: '0 → ~60%', label: 'Regression coverage across platforms' },
-        { metric: '~45%', label: 'Reduction in regression execution time' },
-        { metric: 'Successful', label: 'First mobile app launch without major production issues' },
-        { metric: 'Improved', label: 'Web platform stability and release confidence' }
+        { metric: '60%', label: 'Regression coverage' },
+        { metric: '45%', label: 'Faster regression execution' },
+        { metric: 'iOS + Android', label: 'First mobile app launch, led from design testing to sign-off' }
       ],
       impact: 'Delivered a successful first mobile launch while strengthening web quality, reducing regression risk, and raising release confidence across the product.'
     }

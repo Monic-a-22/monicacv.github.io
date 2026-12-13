@@ -9,7 +9,6 @@ import Skills from "@/pages/Skills.jsx"
 import Experience from "@/pages/Experience.jsx"
 import CaseStudies from "@/pages/CaseStudies.jsx"
 import Achievements from "@/pages/Achievements.jsx"
-import Testimonials from "@/pages/Testimonials.jsx"
 import Contact from "@/pages/Contact.jsx"
 
 const pages = [
@@ -19,7 +18,6 @@ const pages = [
   { name: "Experience", component: Experience },
   { name: "CaseStudies", component: CaseStudies },
   { name: "Achievements", component: Achievements },
-  { name: "Testimonials", component: Testimonials },
   { name: "Contact", component: Contact },
 ]
 

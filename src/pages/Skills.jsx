@@ -27,8 +27,7 @@ export default function Skills() {
         { name: "Cypress", level: 90, desc: "JavaScript-based E2E testing" },
         { name: "Pytest", level: 90, desc: "Python test framework for API and backend" },
         { name: "Selenium", level: 85, desc: "Cross-browser web automation" },
-        { name: "TestNG", level: 80, desc: "Java testing framework" },
-        { name: "Cucumber", level: 75, desc: "BDD framework for readable tests" }
+        { name: "TestNG", level: 80, desc: "Java testing framework" }
       ]
     },
     languages: {
@@ -39,6 +38,7 @@ export default function Skills() {
         { name: "Python", level: 92, desc: "Primary automation and scripting language" },
         { name: "JavaScript", level: 88, desc: "Frontend and Node.js testing" },
         { name: "TypeScript", level: 85, desc: "Type-safe JavaScript development" },
+        { name: "Java", level: 75, desc: "Selenium and TestNG automation" },
         { name: "SQL", level: 80, desc: "Database queries and validation" }
       ]
     },
@@ -48,12 +48,12 @@ export default function Skills() {
       color: "emerald",
       skills: [
         { name: "UI/E2E Testing", level: 95, desc: "Full user journey validation" },
-        { name: "API Testing", level: 92, desc: "REST/GraphQL endpoint testing" },
+        { name: "API Testing", level: 92, desc: "REST endpoint testing" },
         { name: "Schema Validation", level: 88, desc: "Contract checks for API payloads" },
         { name: "Integration Testing", level: 90, desc: "Service interaction validation" },
         { name: "SDK Testing", level: 85, desc: "Developer experience validation" },
-        { name: "Performance Testing", level: 75, desc: "Load and stress testing" },
-        { name: "Security Testing", level: 70, desc: "Vulnerability and penetration basics" }
+        { name: "Load & Performance Testing", level: 80, desc: "AI gateway latency and throughput" },
+        { name: "Mobile Testing", level: 80, desc: "iOS and Android app launches" }
       ]
     },
     cicd: {
@@ -65,7 +65,19 @@ export default function Skills() {
         { name: "Jenkins", level: 80, desc: "Enterprise CI/CD pipelines" },
         { name: "Docker", level: 85, desc: "Containerized test environments" },
         { name: "Kubernetes", level: 75, desc: "Container orchestration" },
-        { name: "Kafka", level: 72, desc: "Event-driven system testing" }
+        { name: "Kafka", level: 72, desc: "Event-driven system testing" },
+        { name: "AWS / GCP / Azure", level: 75, desc: "Model deployment and cluster testing" }
+      ]
+    },
+    ai: {
+      icon: Zap,
+      title: "AI Quality",
+      color: "violet",
+      skills: [
+        { name: "LLM & Agent Evaluation", level: 88, desc: "Response quality, tool calls, regressions between model versions" },
+        { name: "AI Gateway Testing", level: 90, desc: "Routing, fallbacks, rate limits, budgets, guardrails" },
+        { name: "MCP & Tool Integrations", level: 85, desc: "End-to-end agent workflow validation" },
+        { name: "AI-assisted Testing", level: 88, desc: "Cursor, Claude and Codex for test code, debugging and review" }
       ]
     },
     process: {
@@ -92,9 +104,9 @@ export default function Skills() {
         { name: "Jira", level: 95, desc: "Project and bug tracking" },
         { name: "Git/GitHub", level: 92, desc: "Version control" },
         { name: "Xray", level: 88, desc: "Test management" },
-        { name: "Zephyr", level: 85, desc: "Test case management" },
         { name: "Postman", level: 90, desc: "API development and testing" },
         { name: "Grafana", level: 78, desc: "Observability and monitoring" },
+        { name: "Currents.dev", level: 80, desc: "Test reporting and flaky-test tracking" },
         { name: "PostgreSQL/MySQL", level: 80, desc: "Database management" }
       ]
     }
@@ -132,8 +144,8 @@ export default function Skills() {
               Technical <span className="text-violet-400">Arsenal</span>
             </h1>
             <p className="text-lg text-slate-400 max-w-2xl mx-auto">
-              A comprehensive toolkit built over 7+ years of quality engineering 
-              across SaaS, ML platforms, and consumer products.
+              A toolkit built over 8 years of quality engineering
+              across SaaS, AI and ML platforms, and consumer products.
             </p>
           </motion.div>
         </div>
@@ -287,7 +299,7 @@ export default function Skills() {
               </div>
               <div className="text-left">
                 <h3 className="text-white font-semibold text-lg">ISTQB Certified Tester</h3>
-                <p className="text-slate-400">Foundation Level</p>
+                <p className="text-slate-400">Foundation Level (CTFL) · Testing with Generative AI (CT-GenAI)</p>
               </div>
             </div>
           </motion.div>
