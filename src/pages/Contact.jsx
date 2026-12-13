@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { 
   Mail, Linkedin, MapPin, Send, CheckCircle2, 
-  MessageSquare, Calendar, ArrowRight
+  MessageSquare, Calendar, ArrowRight, FileText
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -80,6 +80,13 @@ export default function Contact() {
       value: 'linkedin.com/in/monica-cv',
       href: 'https://www.linkedin.com/in/monica-cv',
       color: 'blue'
+    },
+    {
+      icon: FileText,
+      label: 'CV (PDF)',
+      value: 'Download my CV',
+      href: `${import.meta.env.BASE_URL}Monica_CV_Rao_Senior_SDET.pdf`,
+      color: 'emerald'
     }
   ];
 

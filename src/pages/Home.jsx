@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
 import { motion } from 'framer-motion';
-import { ArrowRight, Mail, Sparkles, Shield, Rocket, Code2 } from 'lucide-react';
+import { ArrowRight, Mail, Sparkles, Shield, Rocket, Code2, Download } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 export default function Home() {
@@ -103,6 +103,12 @@ export default function Home() {
                     Get in Touch
                   </Button>
                 </Link>
+                <a href={`${import.meta.env.BASE_URL}Monica_CV_Rao_Senior_SDET.pdf`} target="_blank" rel="noopener noreferrer" download>
+                  <Button size="lg" variant="outline" className="border-slate-700 text-slate-300 hover:bg-slate-800 px-8 py-6 text-lg rounded-xl">
+                    <Download className="mr-2 w-5 h-5" />
+                    Download CV
+                  </Button>
+                </a>
               </div>
             </motion.div>
 
